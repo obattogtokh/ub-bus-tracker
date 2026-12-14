@@ -1,0 +1,20 @@
+# Never commit personal packet captures or secrets
+*.pcap
+*.pcapng
+.env
+.env.*
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime OSRM geometry cache (rebuilt automatically per route)
+data/geometry_cache/*.json
